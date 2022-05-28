@@ -129,9 +129,6 @@ Esta seção lista todos os requisitos detalhados para FPIJ-App
 | E1-1 | O Sistema deve permitir ao Secretário inserir, buscar, editar e deletar Alunos |
 | E2-1 | O Sistema deve permitir ao Secretário inserir, buscar, editar e deletar Professores |
 | E3-1 | O Sistema deve permitir ao Secretário inserir, buscar, editar e deletar Entidades |
-|
- |
- |
 
 **5. Requisitos Não-Funcionais**
 
