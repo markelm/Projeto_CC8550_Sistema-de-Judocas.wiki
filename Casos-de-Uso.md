@@ -1,45 +1,5 @@
 Formulário de Casos de Uso
 
-Preparado por 
-
-Preparado para 
-
-Versão 
-
-Data: 
-
-Histórico de Revisões
-
-|      |        |       |           |
-| ---- | ------ | ----- | --------- |
-| Data | Versão | Autor | Descrição |
-|      |        |       |           |
-|      |        |       |           |
-|      |        |       |           |
-|      |        |       |           |
-
-Revisões do Documento
-
-|      |        |                 |                          |
-| ---- | ------ | --------------- | ------------------------ |
-| Data | Versão | Nome do Revisor | Informações para Contato |
-|      |        |                 |                          |
-|      |        |                 |                          |
-|      |        |                 |                          |
-|      |        |                 |                          |
-
-Aprovação do Documento
-
-|      |        |      |                          |
-| ---- | ------ | ---- | ------------------------ |
-| Data | Versão | Nome | Informações para Contato |
-|      |        |      |                          |
-|      |        |      |                          |
-|      |        |      |                          |
-|      |        |      |                          |
-
-Formulário de Casos de Uso
-
 <table>
 <tbody>
 <tr class="odd">
