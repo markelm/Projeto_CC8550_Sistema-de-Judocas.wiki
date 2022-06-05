@@ -119,7 +119,7 @@ Esta pessoa não irá interagir diretamente com o sistema. É responsável por i
 | FPIJ-App | Aplicação desktop para gerenciar as  transações de inserção, edição, busca e deleção de Filiados e Entidades. |
 | Utiliza os Casos de Uso: E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, E11, E12, H13, H14, H15 |
 
-**4.5**** Requisitos detalhados de Casos de Uso**
+#### 4.5 Requisitos detalhados de Casos de Uso
 **4.5.1**  **FPIJ-App**  **– Requisitos**
 
 Esta seção lista todos os requisitos detalhados para FPIJ-App
@@ -130,7 +130,7 @@ Esta seção lista todos os requisitos detalhados para FPIJ-App
 | E2-1 | O Sistema deve permitir ao Secretário inserir, buscar, editar e deletar Professores |
 | E3-1 | O Sistema deve permitir ao Secretário inserir, buscar, editar e deletar Entidades |
 
-**5. Requisitos Não-Funcionais**
+### 5. Requisitos Não-Funcionais
 
 Este Sistema não demanda grande capacidade de processamento
 
