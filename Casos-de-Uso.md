@@ -1,4 +1,4 @@
-Formulário de Casos de Uso
+### 1 Adicionar Aluno
 
 <table>
 <tbody>
@@ -59,6 +59,8 @@ Formulário de Casos de Uso
 </tbody>
 </table>
 
+### 2 Buscar Aluno
+
 <table>
 <tbody>
 <tr class="odd">
@@ -112,6 +114,7 @@ Formulário de Casos de Uso
 </tbody>
 </table>
 
+### 3 Atualizar Aluno
 <table>
 <tbody>
 <tr class="odd">
@@ -177,6 +180,8 @@ Formulário de Casos de Uso
 </tr>
 </tbody>
 </table>
+
+### 4 Adicionar Professor
 
 <table>
 <tbody>
@@ -248,6 +253,8 @@ Formulário de Casos de Uso
 </tbody>
 </table>
 
+### 5 Buscar Professor
+
 <table>
 <tbody>
 <tr class="odd">
@@ -300,6 +307,8 @@ Formulário de Casos de Uso
 </tr>
 </tbody>
 </table>
+
+### 6 Atualizar Professor
 
 <table>
 <tbody>
@@ -367,6 +376,8 @@ Formulário de Casos de Uso
 </tbody>
 </table>
 
+### 7 Adicionar Entidade
+
 <table>
 <tbody>
 <tr class="odd">
@@ -423,6 +434,8 @@ Formulário de Casos de Uso
 </tbody>
 </table>
 
+### 8 Buscar Entidade
+
 <table>
 <tbody>
 <tr class="odd">
@@ -475,6 +488,8 @@ Formulário de Casos de Uso
 </tr>
 </tbody>
 </table>
+
+### 9 Atualizar Entidade
 
 <table>
 <tbody>
