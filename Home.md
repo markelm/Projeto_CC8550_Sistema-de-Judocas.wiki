@@ -29,7 +29,7 @@ Durante as entrevistas foram encontrados os seguites Stakeholders:
 | Banco de Dados Embarcado | Banco de dados embutido na aplicação, sem a necessidade de uma instalação à parte |
 | GUI | Interface Gráfica de Usuário (Graphic User Interface) |
 
-### 2. RESTRIÇÕES
+### 2. Restrições
 
 #### 2.1 Restrições de Equipe e Processo de Desenvolvimento
 
@@ -43,7 +43,7 @@ Pelo fato de a Federação não poder bancar os custos da compra de ambientes in
 
 Deve-se preferencialmente optar pela utilização de um SGBD embarcado, evitando assim que o usuário tenha necessidade de instalar e configurar o mesmo além da própria instalação da aplicação.
 
-### 3. RISCOS
+### 3. Riscos
 
 #### 3.1 Riscos Tecnológicos
 
