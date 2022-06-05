@@ -1,4 +1,4 @@
-### 1 Introdução
+### 1. Introdução
 
 #### 1.1 Propósito
 
@@ -43,7 +43,7 @@ Pelo fato de a Federação não poder bancar os custos da compra de ambientes in
 
 Deve-se preferencialmente optar pela utilização de um SGBD embarcado, evitando assim que o usuário tenha necessidade de instalar e configurar o mesmo além da própria instalação da aplicação.
 
-#### 3. RISCOS
+### 3. RISCOS
 
 #### 3.1 Riscos Tecnológicos
 
