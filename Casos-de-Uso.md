@@ -1,4 +1,4 @@
-### 1 Adicionar Aluno
+### 1. Adicionar Aluno
 
 <table>
 <tbody>
@@ -59,7 +59,7 @@
 </tbody>
 </table>
 
-### 2 Buscar Aluno
+### 2. Buscar Aluno
 
 <table>
 <tbody>
@@ -114,7 +114,7 @@
 </tbody>
 </table>
 
-### 3 Atualizar Aluno
+### 3. Atualizar Aluno
 <table>
 <tbody>
 <tr class="odd">
@@ -181,7 +181,7 @@
 </tbody>
 </table>
 
-### 4 Adicionar Professor
+### 4. Adicionar Professor
 
 <table>
 <tbody>
@@ -253,7 +253,7 @@
 </tbody>
 </table>
 
-### 5 Buscar Professor
+### 5. Buscar Professor
 
 <table>
 <tbody>
@@ -308,7 +308,7 @@
 </tbody>
 </table>
 
-### 6 Atualizar Professor
+### 6. Atualizar Professor
 
 <table>
 <tbody>
@@ -376,7 +376,7 @@
 </tbody>
 </table>
 
-### 7 Adicionar Entidade
+### 7. Adicionar Entidade
 
 <table>
 <tbody>
@@ -434,7 +434,7 @@
 </tbody>
 </table>
 
-### 8 Buscar Entidade
+### 8. Buscar Entidade
 
 <table>
 <tbody>
@@ -489,7 +489,7 @@
 </tbody>
 </table>
 
-### 9 Atualizar Entidade
+### 9. Atualizar Entidade
 
 <table>
 <tbody>
