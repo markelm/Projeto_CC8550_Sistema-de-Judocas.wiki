@@ -21,7 +21,7 @@
 ![image](https://user-images.githubusercontent.com/28612838/172082621-5c7b562f-eb0f-43a3-9f73-efff7631ad10.png)
 
 
-DIAGRAMA DE COMUNICAÇÃO (OU COLABORAÇÃO)
+### DIAGRAMA DE COMUNICAÇÃO (OU COLABORAÇÃO)
 
 1.  1.  Diagrama para o caso de uso “Cadastrar Aluno”.
     2.  Os outros casos de uso são semelhantes, mundando a apenas as
