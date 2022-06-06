@@ -1,6 +1,6 @@
 ## CC8550 - SIMULAÇÃO E TESTE DE SOFTWARE
 
-## Grupo
+Grupo<br/>
 Markel Macedo<br/>
 Matheus Ferreira
 
