@@ -1,4 +1,4 @@
-#CC8550 - SIMULAÇÃO E TESTE DE SOFTWARE
+## CC8550 - SIMULAÇÃO E TESTE DE SOFTWARE
 
 ## Grupo
 Markel Macedo<br/>
