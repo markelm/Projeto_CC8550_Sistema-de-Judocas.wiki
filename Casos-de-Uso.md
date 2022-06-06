@@ -1,3 +1,6 @@
+### DIAGRAMA DE CASOS DE USO
+![image](https://user-images.githubusercontent.com/28612838/172082730-0192ea04-b284-4477-85e4-b9718cad23d0.png)
+
 ### 1. Adicionar Aluno
 
 <table>
